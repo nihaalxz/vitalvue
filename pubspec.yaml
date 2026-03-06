@@ -1,0 +1,46 @@
+name: vital_vue
+description: VitalVue — ICU Patient Monitoring Dashboard
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  fl_chart: ^0.68.0
+  google_fonts: ^6.1.0
+  flutter_animate: ^4.5.0
+  flutter_svg: ^2.2.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - lib/assets/icons/
+  fonts:
+    - family: Lufga
+      fonts:
+        - asset: lib/assets/fonts/lufga/LufgaThin.ttf
+          weight: 100
+        - asset: lib/assets/fonts/lufga/LufgaExtraLight.ttf
+          weight: 200
+        - asset: lib/assets/fonts/lufga/LufgaLight.ttf
+          weight: 300
+        - asset: lib/assets/fonts/lufga/LufgaRegular.ttf
+          weight: 400
+        - asset: lib/assets/fonts/lufga/LufgaMedium.ttf
+          weight: 500
+        - asset: lib/assets/fonts/lufga/LufgaSemiBold.ttf
+          weight: 600
+        - asset: lib/assets/fonts/lufga/LufgaBold.ttf
+          weight: 700
+        - asset: lib/assets/fonts/lufga/LufgaExtraBold.ttf
+          weight: 800
+        - asset: lib/assets/fonts/lufga/LufgaBlack.ttf
+          weight: 900
